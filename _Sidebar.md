@@ -10,7 +10,11 @@
 * ### [Data Definition](https://github.com/RamNayakTech/knowledge-hub/wiki/SQL-Data-Definition-Language)
 
 ## Python
-
+* ### [Basics](https://github.com/RamNayakTech/knowledge-hub/wiki/python-basics)
+* ### [Functional]()
+* ### [OOPs]()
+* ### [Threading, asycio]()
+* ### [Unit testing](https://github.com/RamNayakTech/knowledge-hub/wiki/Unit-Testing)
 
 ## Pandas
 
