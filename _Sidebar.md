@@ -7,7 +7,7 @@
 ## SQL
 * ### [Topics](https://github.com/ram04nayak/knowledge-hub/wiki/SQL-Topics)
 * ### [Data Manipulation]()
-* ### [Data Definition]()
+* ### [Data Definition](https://github.com/RamNayakTech/knowledge-hub/wiki/SQL-Data-Definition-Language)
 
 ## Python
 
