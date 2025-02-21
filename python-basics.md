@@ -19,7 +19,7 @@ We have multiple options when it comes to development environment.
 * Jupiter Notebooks
 
 Popularity of the IDEs based on Jetbrains survey
-![image](https://github.com/user-attachments/assets/ab9e67df-1916-4c20-a4ca-dc18772ef869)
+<p><img src="https://github.com/user-attachments/assets/ab9e67df-1916-4c20-a4ca-dc18772ef869" width="400" height="400">
 
 
 ### Libraries
