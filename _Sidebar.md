@@ -6,6 +6,8 @@
 
 ## SQL
 * ### [Topics](https://github.com/ram04nayak/knowledge-hub/wiki/SQL-Topics)
+* ### [Data Manipulation]()
+* ### [Data Definition]()
 
 ## Python
 
