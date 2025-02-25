@@ -1,3 +1,9 @@
+Tokenization - word Vs characters
+
+**Corpora** - Huge dataset collected from various sources used for training
+**OOV** - Out Of Vocabulary
+
+
 ## 1. **Byte-Pair Encoding**
 
 A simple form of data compression algorithm in which the most common pair of consecutive bytes of data is replaced with a byte that does not occur in that data. 
