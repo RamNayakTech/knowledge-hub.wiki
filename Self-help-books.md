@@ -3,7 +3,7 @@
 ---
 config:
   theme: forest
-  look: handDrawn
+  look: neutral
   layout: dagre
 ---
 flowchart LR
@@ -15,5 +15,5 @@ flowchart LR
     F --> T["Never split the business"]
     G --> U["Your next Five moves"]
     H --> V["The intelligence Trap"]
-    classDef Pine stroke-width:1px, stroke-dasharray:none, stroke:#254336, fill:#27654A, color:#FFFFFF
+    classDef Pine stroke-width:.5px, stroke-dasharray:none, stroke:#254336, fill:#27654A, color:#432525
 ```
